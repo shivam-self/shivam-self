@@ -1,3 +1,11 @@
+# Shivam Gupta
+
+I build AI applications that can retrieve evidence and use tools. Three examples from my repositories
+
+- [Document Q&A with LangGraph](https://github.com/shivam-self/advanced-rag-langgraph) pairs answers with source evidence so readers can check them against the document.
+- [Project Desk](https://github.com/shivam-self/project-desk-rag) brings retrieval into the browser and lets readers explore robotics records.
+- [Tool-using agent](https://github.com/shivam-self/ai-agent) connects a language model to callable tools in JavaScript.
+
 <!-- HEADER -->
 <div align="center">
 
