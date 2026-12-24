@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="222" viewBox="0 0 846 222" role="img" aria-labelledby="title">
+<title id="title">Shivam Gupta · AI and backend engineering</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#375775"/></pattern></defs>
+<rect width="846" height="222" fill="#102c45"/><rect width="846" height="222" fill="url(#grid)"/>
+<g fill="none" stroke="#7fd7ff"><path d="M18 29V17h12m786 0h12v12M18 193v12h12m786 0h12v-12M32 158h782"/><g transform="translate(727 76)" stroke-width="2"><path d="m0 -40 50 26-50 26-50-26z m-50 42 50 26 50-26 m-100-14 50 26 50-26"/><path d="M0-52v112M-65 0H65" stroke-dasharray="3 6" opacity=".55"/></g></g>
+<g font-family="monospace" fill="#7fd7ff" font-size="14"><text x="36" y="49">ENGINEERING PORTFOLIO</text><text x="36" y="189">RETRIEVAL   /   AGENTS   /   EVALUATION</text></g>
+<text x="32" y="129" font-family="system-ui,sans-serif" font-size="66" font-weight="700" fill="#edf6ff">Shivam Gupta</text></svg>
