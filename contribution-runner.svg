@@ -1,0 +1,390 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="255" viewBox="0 0 960 255" role="img" aria-labelledby="title desc">
+<title id="title">Shivam Gupta — Contribution Runner</title><desc id="desc">Original robot animation collecting 97 active days and 673 real contributions, December 29 2026 snapshot.</desc>
+<rect width="960" height="255" rx="14" fill="#0b1420"/><rect x="1" y="1" width="958" height="253" rx="13" fill="none" stroke="#30465b"/>
+<g font-family="monospace"><text x="24" y="32" font-size="22" font-weight="bold" fill="#e6f5ff">SHIVAM // CONTRIBUTION RUN</text><text x="25" y="52" font-size="12" fill="#8097aa">GITHUB ARCADE · 97 ACTIVE DAYS · DEC 29, 2026</text><text x="927" y="16" text-anchor="end" font-size="10" fill="#8097aa">POINTS COLLECTED</text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="1">0 / 673<animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.09063;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">30 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.09063;0.16562;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">68 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.16562;0.24062;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">95 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.24062;0.31563;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">112 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.31563;0.39063;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">126 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.39063;0.46563;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">379 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.46563;0.54063;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">389 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.54063;0.61563;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">422 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.61563;0.69063;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">464 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.69063;0.76563;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">482 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.76563;0.84062;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">506 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.84062;0.91563;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">657 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.91563;0.925;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="927" y="39" text-anchor="end" fill="#83f6b3" font-size="26" font-weight="bold" opacity="0">673 / 673<animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.925;1" dur="26s" repeatCount="indefinite"/></text>
+<text x="32" y="76" fill="#8097aa" font-size="10">Jan</text><text x="117" y="76" fill="#8097aa" font-size="10">Feb</text><text x="185" y="76" fill="#8097aa" font-size="10">Mar</text><text x="253" y="76" fill="#8097aa" font-size="10">Apr</text><text x="321" y="76" fill="#8097aa" font-size="10">May</text><text x="406" y="76" fill="#8097aa" font-size="10">Jun</text><text x="474" y="76" fill="#8097aa" font-size="10">Jul</text><text x="542" y="76" fill="#8097aa" font-size="10">Aug</text><text x="627" y="76" fill="#8097aa" font-size="10">Sep</text><text x="695" y="76" fill="#8097aa" font-size="10">Oct</text><text x="780" y="76" fill="#8097aa" font-size="10">Nov</text><text x="848" y="76" fill="#8097aa" font-size="10">Dec</text>
+<rect x="32" y="86" width="13" height="13" rx="3" fill="#1b8867"><title>2025-12-28: 10 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.025;0.034;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="32" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="32" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2025-12-30: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.03438;0.04338;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="32" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="32" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="32" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="32" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="49" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="49" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="49" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="49" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="49" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="49" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="49" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-10: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.04375;0.05275;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="66" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-11: 4 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.05313;0.06213;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="66" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="66" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="66" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="66" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="66" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-16: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.0625;0.0715;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="66" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-17: 5 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.07187;0.08087;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="83" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-18: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.08125;0.09025;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="83" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="83" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="83" y="137" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-21: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.09063;0.09963;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="83" y="154" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-22: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.1;0.109;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="83" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-23: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.10938;0.11837;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="83" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-24: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.11875;0.12775;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="100" y="86" width="13" height="13" rx="3" fill="#1b8867"><title>2026-01-25: 11 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.12813;0.13713;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="100" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="100" y="120" width="13" height="13" rx="3" fill="#2abf90"><title>2026-01-27: 12 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.1375;0.1465;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="100" y="137" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-28: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.14688;0.15588;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="100" y="154" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-29: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.15625;0.16525;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="100" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="100" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-01-31: 4 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.16562;0.17463;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="117" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="117" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="117" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-02-03: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.175;0.184;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="117" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="117" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="117" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="117" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="134" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="134" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-02-09: 4 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.18438;0.19338;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="134" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="134" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="134" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="134" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="134" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="151" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="151" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-02-16: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.19375;0.20275;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="151" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="151" y="137" width="13" height="13" rx="3" fill="#1b8867"><title>2026-02-18: 10 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.20313;0.21213;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="151" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="151" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-02-20: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.2125;0.2215;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="151" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="168" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-02-22: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.22188;0.23088;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="168" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-02-23: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.23125;0.24025;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="168" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="168" y="137" width="13" height="13" rx="3" fill="#134e41"><title>2026-02-25: 4 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.24062;0.24962;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="168" y="154" width="13" height="13" rx="3" fill="#134e41"><title>2026-02-26: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.25;0.259;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="168" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-02-27: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.25938;0.26838;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="168" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="185" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-01: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.26875;0.27775;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="185" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-02: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.27813;0.28713;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="185" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-03: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.2875;0.2965;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="185" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="185" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="185" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="185" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="202" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="202" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="202" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-10: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.29688;0.30588;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="202" y="137" width="13" height="13" rx="3" fill="#1b8867"><title>2026-03-11: 7 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.30625;0.31525;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="202" y="154" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-12: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.31563;0.32463;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="202" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="202" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-14: 4 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.325;0.334;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="219" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-15: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.33438;0.34338;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="219" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="219" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-17: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.34375;0.35275;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="219" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="219" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="219" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="219" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-21: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.35313;0.36213;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="236" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="236" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-23: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.3625;0.3715;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="236" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="236" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="236" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="236" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-27: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.37188;0.38088;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="236" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="253" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="253" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="253" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-03-31: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.38125;0.39025;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="253" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="253" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="253" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="253" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="270" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-04-05: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.39063;0.39963;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="270" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="270" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-04-07: 4 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.4;0.409;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="270" y="137" width="13" height="13" rx="3" fill="#1b8867"><title>2026-04-08: 8 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.40937;0.41837;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="270" y="154" width="13" height="13" rx="3" fill="#134e41"><title>2026-04-09: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.41875;0.42775;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="270" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="270" y="188" width="13" height="13" rx="3" fill="#2abf90"><title>2026-04-11: 16 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.42813;0.43713;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="287" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="287" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-04-13: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.4375;0.4465;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="287" y="120" width="13" height="13" rx="3" fill="#83f6b3"><title>2026-04-14: 209 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.44688;0.45588;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="287" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="287" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="287" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="287" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="304" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-04-19: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.45625;0.46525;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="304" y="103" width="13" height="13" rx="3" fill="#1b8867"><title>2026-04-20: 8 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.46563;0.47463;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="304" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-04-21: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.475;0.484;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="304" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="304" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="304" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="304" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="321" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="321" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="321" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-04-28: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.48438;0.49338;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="321" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="321" y="154" width="13" height="13" rx="3" fill="#134e41"><title>2026-04-30: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.49375;0.50275;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="321" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-05-01: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.50312;0.51212;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="321" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="338" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="338" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="338" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-05-05: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.5125;0.5215;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="338" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="338" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="338" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-05-08: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.52187;0.53087;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="338" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="355" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-05-10: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.53125;0.54025;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="355" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="355" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="355" y="137" width="13" height="13" rx="3" fill="#134e41"><title>2026-05-13: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.54063;0.54963;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="355" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="355" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="355" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="372" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="372" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-05-18: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.55;0.559;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="372" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="372" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="372" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="372" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="372" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="389" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="389" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="389" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="389" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="389" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="389" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="389" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="406" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="406" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="406" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="406" y="137" width="13" height="13" rx="3" fill="#134e41"><title>2026-06-03: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.55938;0.56838;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="406" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="406" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="406" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="423" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="423" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-06-08: 4 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.56875;0.57775;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="423" y="120" width="13" height="13" rx="3" fill="#1b8867"><title>2026-06-09: 7 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.57813;0.58713;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="423" y="137" width="13" height="13" rx="3" fill="#1b8867"><title>2026-06-10: 7 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.5875;0.5965;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="423" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="423" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="423" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="440" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="440" y="103" width="13" height="13" rx="3" fill="#1b8867"><title>2026-06-15: 7 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.59688;0.60588;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="440" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-06-16: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.60625;0.61525;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="440" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="440" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="440" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-06-19: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.61563;0.62463;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="440" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="457" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-06-21: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.625;0.634;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="457" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="457" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="457" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="457" y="154" width="13" height="13" rx="3" fill="#134e41"><title>2026-06-25: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.63438;0.64338;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="457" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="457" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-06-27: 5 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.64375;0.65275;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="474" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-06-28: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.65313;0.66213;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="474" y="103" width="13" height="13" rx="3" fill="#83f6b3"><title>2026-06-29: 22 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.6625;0.6715;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="474" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-06-30: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.67188;0.68088;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="474" y="137" width="13" height="13" rx="3" fill="#1b8867"><title>2026-07-01: 6 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.68125;0.69025;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="474" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="474" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="474" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-07-04: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.69063;0.69963;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="491" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="491" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="491" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="491" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="491" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="491" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-07-10: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.7;0.709;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="491" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="508" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="508" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="508" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-07-14: 5 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.70938;0.71838;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="508" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="508" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="508" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="508" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="525" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="525" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="525" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="525" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="525" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="525" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-07-24: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.71875;0.72775;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="525" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="542" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="542" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="542" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-07-28: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.72813;0.73713;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="542" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="542" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="542" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="542" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-08-01: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.7375;0.7465;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="559" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="559" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="559" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="559" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="559" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="559" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="559" y="188" width="13" height="13" rx="3" fill="#134e41"><title>2026-08-08: 4 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.74687;0.75587;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="576" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="576" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="576" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="576" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="576" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="576" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="576" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="593" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="593" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="593" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-08-18: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.75625;0.76525;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="593" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="593" y="154" width="13" height="13" rx="3" fill="#134e41"><title>2026-08-20: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.76563;0.77463;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="593" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="593" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="610" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="610" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="610" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="610" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="610" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="610" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="610" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="627" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="627" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="627" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="627" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="627" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="627" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="627" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="644" y="86" width="13" height="13" rx="3" fill="#1b8867"><title>2026-09-06: 7 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.775;0.784;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="644" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-09-07: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.78438;0.79338;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="644" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="644" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="644" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="644" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="644" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="661" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="661" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="661" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="661" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="661" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="661" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="661" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="678" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="678" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="678" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="678" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="678" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="678" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="678" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="695" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="695" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="695" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="695" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="695" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="695" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="695" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="712" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="712" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="712" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="712" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="712" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="712" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="712" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="729" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="729" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="729" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="729" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="729" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="729" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="729" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="746" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="746" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="746" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="746" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="746" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="746" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="746" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="763" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="763" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-10-26: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.79375;0.80275;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="763" y="120" width="13" height="13" rx="3" fill="#134e41"><title>2026-10-27: 4 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.80313;0.81213;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="763" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="763" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="763" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="763" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="780" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="780" y="103" width="13" height="13" rx="3" fill="#134e41"><title>2026-11-02: 5 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.8125;0.8215;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="780" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="780" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="780" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="780" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="780" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="797" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="797" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="797" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="797" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="797" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="797" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="797" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="814" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="814" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="814" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="814" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="814" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="814" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="814" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="831" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="831" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="831" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="831" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="831" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="831" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="831" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="848" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="848" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="848" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="848" y="137" width="13" height="13" rx="3" fill="#134e41"><title>2026-12-02: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.82188;0.83088;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="848" y="154" width="13" height="13" rx="3" fill="#134e41"><title>2026-12-03: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.83125;0.84025;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="848" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="848" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="865" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="865" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="865" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="865" y="137" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="865" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="865" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-12-11: 2 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.84062;0.84962;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="865" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="882" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="882" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="882" y="120" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="882" y="137" width="13" height="13" rx="3" fill="#134e41"><title>2026-12-16: 1 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.85;0.859;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="882" y="154" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="882" y="171" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="882" y="188" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="899" y="86" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="899" y="103" width="13" height="13" rx="3" fill="#182432"></rect>
+<rect x="899" y="120" width="13" height="13" rx="3" fill="#1b8867"><title>2026-12-22: 6 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.85938;0.86838;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="899" y="137" width="13" height="13" rx="3" fill="#83f6b3"><title>2026-12-23: 90 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.86875;0.87775;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="899" y="154" width="13" height="13" rx="3" fill="#83f6b3"><title>2026-12-24: 19 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.87813;0.88713;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="899" y="171" width="13" height="13" rx="3" fill="#134e41"><title>2026-12-25: 3 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.8875;0.8965;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="899" y="188" width="13" height="13" rx="3" fill="#1b8867"><title>2026-12-26: 11 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.89688;0.90588;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="916" y="86" width="13" height="13" rx="3" fill="#134e41"><title>2026-12-27: 5 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.90625;0.91525;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="916" y="103" width="13" height="13" rx="3" fill="#2abf90"><title>2026-12-28: 16 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.91563;0.92463;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<rect x="916" y="120" width="13" height="13" rx="3" fill="#2abf90"><title>2026-12-29: 16 contributions</title><animate attributeName="opacity" values="1;1;0.13;0.13;1" keyTimes="0;0.925;0.934;0.985;1" dur="26s" repeatCount="indefinite"/></rect>
+<g transform="translate(20 92)"><animateTransform attributeName="transform" type="translate" values="20,92;38.5,92.5;38.5,126.5;55.5,194.5;72.5,92.5;72.5,177.5;72.5,194.5;89.5,92.5;89.5,143.5;89.5,160.5;89.5,177.5;89.5,194.5;106.5,92.5;106.5,126.5;106.5,143.5;106.5,160.5;106.5,194.5;123.5,126.5;140.5,109.5;157.5,109.5;157.5,143.5;157.5,177.5;174.5,92.5;174.5,109.5;174.5,143.5;174.5,160.5;174.5,177.5;191.5,92.5;191.5,109.5;191.5,126.5;208.5,126.5;208.5,143.5;208.5,160.5;208.5,194.5;225.5,92.5;225.5,126.5;225.5,194.5;242.5,109.5;242.5,177.5;259.5,126.5;276.5,92.5;276.5,126.5;276.5,143.5;276.5,160.5;276.5,194.5;293.5,109.5;293.5,126.5;310.5,92.5;310.5,109.5;310.5,126.5;327.5,126.5;327.5,160.5;327.5,177.5;344.5,126.5;344.5,177.5;361.5,92.5;361.5,143.5;378.5,109.5;412.5,143.5;429.5,109.5;429.5,126.5;429.5,143.5;446.5,109.5;446.5,126.5;446.5,177.5;463.5,92.5;463.5,160.5;463.5,194.5;480.5,92.5;480.5,109.5;480.5,126.5;480.5,143.5;480.5,194.5;497.5,177.5;514.5,126.5;531.5,177.5;548.5,126.5;548.5,194.5;565.5,194.5;599.5,126.5;599.5,160.5;650.5,92.5;650.5,109.5;769.5,109.5;769.5,126.5;786.5,109.5;854.5,143.5;854.5,160.5;871.5,177.5;888.5,143.5;905.5,126.5;905.5,143.5;905.5,160.5;905.5,177.5;905.5,194.5;922.5,92.5;922.5,109.5;922.5,126.5;922.5,126.5" keyTimes="0;0.025;0.03438;0.04375;0.05313;0.0625;0.07187;0.08125;0.09063;0.1;0.10938;0.11875;0.12813;0.1375;0.14688;0.15625;0.16562;0.175;0.18438;0.19375;0.20313;0.2125;0.22188;0.23125;0.24062;0.25;0.25938;0.26875;0.27813;0.2875;0.29688;0.30625;0.31563;0.325;0.33438;0.34375;0.35313;0.3625;0.37188;0.38125;0.39063;0.4;0.40937;0.41875;0.42813;0.4375;0.44688;0.45625;0.46563;0.475;0.48438;0.49375;0.50312;0.5125;0.52187;0.53125;0.54063;0.55;0.55938;0.56875;0.57813;0.5875;0.59688;0.60625;0.61563;0.625;0.63438;0.64375;0.65313;0.6625;0.67188;0.68125;0.69063;0.7;0.70938;0.71875;0.72813;0.7375;0.74687;0.75625;0.76563;0.775;0.78438;0.79375;0.80313;0.8125;0.82188;0.83125;0.84062;0.85;0.85938;0.86875;0.87813;0.8875;0.89688;0.90625;0.91563;0.925;1" calcMode="linear" dur="26s" repeatCount="indefinite"/>
+<ellipse cy="12" rx="12" ry="3" fill="#000" opacity=".5"/><path d="M-10 4h20v11H-10z" fill="#22d3ee" stroke="#07121a" stroke-width="1.8"/><path d="M-13-14h26v18h-26z" fill="#e6faff" stroke="#07121a" stroke-width="2" stroke-linejoin="round"/><path d="M-9-10H9v10H-9z" fill="#142a3c"/><path d="M-6-6h3v3h-3zM3-6h3v3H3z" fill="#83f6b3"/><path d="M0-14v-6h5" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="-20" r="2.5" fill="#fbbf24"/>
+<g fill="#e6faff" stroke="#07121a" stroke-width="1.5"><rect x="-9" y="13" width="7" height="5" rx="1"><animate attributeName="y" values="11;15;11" dur=".3s" repeatCount="indefinite"/></rect><rect x="2" y="15" width="7" height="5" rx="1"><animate attributeName="y" values="15;11;15" dur=".3s" repeatCount="indefinite"/></rect></g></g>
+<rect x="24" y="216" width="912" height="6" rx="3" fill="#182432"/><rect x="24" y="216" width="0" height="6" rx="3" fill="#22d3ee"><animate attributeName="width" values="0;912;912" keyTimes="0;0.925;1" dur="26s" repeatCount="indefinite"/></rect><text x="24" y="240" fill="#8097aa" font-size="11">FREE RUN · each tile = an actual contribution day</text><text x="936" y="240" text-anchor="end" fill="#83f6b3" font-size="11">TARGET: 673 · LOOP</text></g></svg>
