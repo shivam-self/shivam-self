@@ -118,6 +118,14 @@ Actively contributing to AI tooling, backend reliability and developer experienc
 ## 🌊 Contribution Activity
 
 <div align="center">
+
+![Shivam Gupta — Contribution Runner](./contribution-runner.svg)
+
+*Pixel robot collects the actual contribution days from my GitHub calendar (snapshot: December 29, 2026).*
+
+</div>
+
+<div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivam-self&theme=dracula&hide_border=false" height="160" alt="streak stats" />
 </div>
 
