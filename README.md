@@ -119,9 +119,9 @@ Actively contributing to AI tooling, backend reliability and developer experienc
 
 <div align="center">
 
-![Shivam Gupta — Contribution Runner](./contribution-runner.svg)
+![Shivam Gupta — Growing Contribution Snake](./contribution-runner.svg)
 
-*Pixel robot collects the actual contribution days from my GitHub calendar (snapshot: December 29, 2026).*
+*The snake eats each active contribution tile and grows as it collects points from my real GitHub calendar (snapshot: December 29, 2026).*
 
 </div>
 
