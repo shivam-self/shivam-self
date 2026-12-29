@@ -1,6 +1,8 @@
 # Shivam Gupta
 
-I build AI applications that can retrieve evidence and use tools. Three examples from my repositories
+**AI Intern · Open Source Contributor · Backend Developer**
+
+I build AI agents, retrieval systems, and reliable backend services. I also contribute fixes and documentation to upstream open-source projects. Three examples from my repositories:
 
 - [Document Q&A with LangGraph](https://github.com/shivam-self/advanced-rag-langgraph) pairs answers with source evidence so readers can check them against the document.
 - [Project Desk](https://github.com/shivam-self/project-desk-rag) brings retrieval into the browser and lets readers explore robotics records.
@@ -18,7 +20,7 @@ I build AI applications that can retrieve evidence and use tools. Three examples
 ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝  ╚═╝  ╚═╝╚═╝     ╚═╝
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C2A8&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Hey+there!+I'm+Shivam+%F0%9F%91%8B;AI+Engineer+%7C+LLM+Apps+%7C+RAG+%26+Agents" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C2A8&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Hey+there!+I'm+Shivam+%F0%9F%91%8B;AI+Intern+%7C+Open+Source+Contributor;LLM+Apps+%7C+RAG+%26+Agents" alt="Typing SVG" />
 
 <br/>
 
@@ -35,24 +37,39 @@ I build AI applications that can retrieve evidence and use tools. Three examples
 
 ```python
 shivam = {
-    "role":        "AI Engineer",
+    "role":        "AI Intern & Open Source Contributor",
     "focus":       ["LLM Apps", "RAG Pipelines", "AI Agents", "Backend Systems"],
     "ai_stack":    ["LangChain", "LangGraph", "Groq", "OpenAI", "Hugging Face"],
     "retrieval":   ["Embeddings", "Vector DBs", "Semantic Search", "Reranking"],
     "backend":     ["FastAPI", "Node.js", "Express", "PostgreSQL", "Redis"],
     "languages":   ["Python", "JavaScript", "TypeScript", "Java"],
     "shipping":    ["Docker", "CI/CD", "AWS"],
-    "currently":   "Building AI that actually resolves things 🤖",
+    "currently":   "Building AI agents and contributing upstream 🤖",
 }
 ```
 
 <br clear="both"/>
 
+## 🔀 Open Source Contributions
+
+Actively contributing to AI tooling, backend reliability and developer experience through bug fixes, regression tests and documentation.
+
+**659 contributions in 2026** · **6 merged PRs (5 upstream)** · [View all merged PRs](https://github.com/search?q=is%3Apr+author%3Ashivam-self+is%3Amerged&type=pullrequests)
+
+*Snapshot: December 29, 2026 · [Latest GitHub activity](https://github.com/shivam-self)*
+
+| Project | Merged contribution |
+|---|---|
+| **Mozilla · UniFFI** | [#3182](https://github.com/mozilla/uniffi-rs/pull/3182) — Corrected the unreleased changelog reference for contributors. |
+| **Neul Labs · FastAgentic** | [#111](https://github.com/neul-labs/fastagentic/pull/111) — Fixed durable Redis initialization for TLS and Unix sockets. |
+| **Neul Labs · FastAgentic** | [#94](https://github.com/neul-labs/fastagentic/pull/94) — Fixed advertised base URLs in A2A agent discovery. |
+| **Neul Labs · Fast LangGraph** | [#136](https://github.com/neul-labs/fast-langgraph/pull/136) — Documented executor-cache lifecycle for FastAPI and prefork workers. |
+
 ## 🚀 Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**ResolvAI**](https://github.com/adit-syntax/ResolvAI) | AI helpdesk: auto-triages tickets, routes them to the right team, RAG over a knowledge base, live system health | FastAPI · React · Groq · PostgreSQL |
+| [**ResolvAI**](https://ai-ticketing-frontend-3253.onrender.com) · [Source](https://github.com/shivam-self/ResolvAI-2) | AI helpdesk: auto-triages tickets, routes them to the right team, RAG over a knowledge base, live system health | FastAPI · React · Groq · PostgreSQL |
 | [**advanced-rag-langgraph**](https://github.com/shivam-self/advanced-rag-langgraph) | Document Q&A with LangGraph, source evidence and free hosted inference | Python · LangGraph |
 | [**project-desk-rag**](https://github.com/shivam-self/project-desk-rag) | Browser-only RAG demo over robotics records | JavaScript |
 | [**pocket-wiki-chat**](https://github.com/shivam-self/pocket-wiki-chat) | Wikipedia chatbot on a free hosted AI API | JavaScript |
